@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "213706744787",
+    "project_id": "fis-rzaprx",
+    "storage_bucket": "fis-rzaprx.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:213706744787:android:ccfb5b6d13130da307c526",
+        "android_client_info": {
+          "package_name": "com.example.fis_rz_aprx_project"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAF1UgCaPxF4qNse2BA7PzK9Yw_8URhVdg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
